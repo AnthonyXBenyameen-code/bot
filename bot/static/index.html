@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>bot · chat</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <main class="chat">
+      <header class="chat__header">
+        <div class="chat__avatar" aria-hidden="true">B</div>
+        <div>
+          <h1 class="chat__title">Botty</h1>
+          <p class="chat__subtitle" id="status">a tiny rule-based chatbot</p>
+        </div>
+      </header>
+
+      <section class="chat__log" id="log" aria-live="polite"></section>
+
+      <form class="chat__form" id="form" autocomplete="off">
+        <input
+          class="chat__input"
+          id="input"
+          type="text"
+          name="message"
+          placeholder="Say hi, ask the time, or try '2 + 2 * 3'"
+          aria-label="Message"
+          required
+        />
+        <button class="chat__send" id="send" type="submit">Send</button>
+      </form>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
